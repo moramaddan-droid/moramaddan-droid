@@ -1,4 +1,4 @@
-# Mohamed Ramadan Motawea
+# Mohamed Ramadan
 
 **Software tester (QA) at Najah Tech** · Mansoura, Egypt
 
