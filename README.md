@@ -7,13 +7,13 @@ I test web and Android applications. At work I write manual test cases, run regr
 **Now**
 - QA / software tester at Najah Tech, since June 2026
 - Studying Energy Technology at East Port Said Technological University, expected 2027
-- Practising test design: equivalence partitioning, boundary values, and clear bug reports
+- Test design: equivalence partitioning, boundary values, and clear bug reports
 
 **Tools**
 - Manual test case design, regression and exploratory testing
 - Postman for API testing
 - Trello for bug tracking
-- Playwright and Selenium: learning automation
+- Test automation: Python, Playwright
 
 **Languages:** Arabic (native), English (improving)
 
