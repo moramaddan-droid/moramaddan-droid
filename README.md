@@ -2,7 +2,7 @@
 
 **Software tester (QA) at Najah Tech** · Mansoura, Egypt
 
-I test web and Android applications. At work I write manual test cases, run regression and exploratory passes, check APIs in Postman, and log bugs in Trello. I am building up automation skills with Playwright and Selenium.
+I test web and Android applications. At work I write manual test cases, run regression and exploratory passes, check APIs in Postman, log bugs in Trello, and write test automation in Python with Playwright.
 
 **Now**
 - QA / software tester at Najah Tech, since June 2026
